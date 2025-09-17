@@ -1,0 +1,135 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #0d6d45; /* Preto de fundo */
+  color: #b9c293; /* Verde musgo claro */
+}
+
+/* HEADER */
+header {
+  position: relative;
+  height: 50vh;
+  overflow: hidden;
+}
+
+.header-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.6);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+nav a {
+  color: #d0d6b5;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #8aa76b; /* Verde musgo escuro */
+}
+
+h1 {
+  font-size: 3rem;
+  color: #d0d6b5;
+}
+
+/* SEÇÕES */
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+h2 {
+  color: #8aa76b;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.projetos-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.projeto-card {
+  background-color: #022215;
+  border: 2px solid #6fce0b;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.projeto-card:hover {
+  transform: scale(1.05);
+}
+
+/* RODAPÉ */
+footer {
+  background-color: #0d6d45;
+  padding: 20px;
+  text-align: center;
+  color: #d0d6b5;
+}
+
+.footer-content {
+  display: flex;
+  flex-direction: column; /* organiza em coluna */
+  align-items: center;    /* centraliza horizontalmente */
+  gap: 10px;              /* espaço entre Hello Kitty e Instagram */
+}
+
+.kitty-footer {
+  width: 80px;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+/* Hello-footer Instagram */
+.Hello-footer img {
+  width: 250px; /* tamanho da imagem */
+  display: inline-block;
+  transition: transform 0.5s ease, filter 0.5s ease;
+  margin-top: 10px;
+}
+
+.Hello-footer:hover img {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 10px #8aa76b); /* brilho verde musgo */
+}
+
+footer p {
+  font-size: 18px;
+}
